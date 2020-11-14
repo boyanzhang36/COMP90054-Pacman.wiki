@@ -7,7 +7,7 @@
     - [[2.3 Approximate Q Learning | 2.3_Approximate_Q]]
     - [[2.4 Decision Tree Integrated Approximate Q-learning | 2.4_DT_Integrated_Approx_Q]]
     - [[2.5 DNN-based Approximate Q Learning | 2.5_DNN_Approx_Q]]
-    - [[2.6 CNN-based Approximate Q Learning | 2.6_ConvNet_Approx_Q]]
+    - [[2.6 CNN-based Approximate Q Learning | 2.6_CNN_Approx_Q]]
 - [[3. Approach Evolution and Experiments | 3._Approach_Evolution]]
 - [[4. Conclusions and Reflections | 4._Challenges_and_Conclusions]]
 
