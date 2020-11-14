@@ -11,8 +11,6 @@
 - [[3. Approach Evolution and Experiments | 3._Approach_Evolution]]
 - [[4. Conclusions and Reflections | 4._Challenges_and_Conclusions]]
 
-[Next Page ](/1._Home)
-
 
 ## Youtube presentation
 <div  align="center">
@@ -32,3 +30,6 @@ List here the full name, email, and student number for each member of the team:
 | Boyang Zhang | 1069342 |[boyang.zhang3@student.unimelb.edu.au](mailto:boyang.zhang3@student.unimelb.edu.au) | 
 | Kan Bu | 895016 |[kanb@student.unimelb.edu.au](mailto:kanb@student.unimelb.edu.au) | 
 | Lin Luo | 989732 |[linluo@student.unimelb.edu.au](mailto:linluo@student.unimelb.edu.au) | 
+
+[[Next Page | 1._Intro]]
+
