@@ -1,6 +1,6 @@
 - [[1. Home and Introduction | 1._Intro]]
 
-- [2. Design Choices]()
+- [[2. Design Choices | 2.1_Classical_Q]]
 
     - [[2.1 Classical Q Learning Approach | 2.1_Classical_Q]]
     - [[2.2 Temporal-difference n-step | 2.2_N_step_TD_Q]]
