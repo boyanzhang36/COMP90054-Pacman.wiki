@@ -1,15 +1,15 @@
-- [1. Home and Introduction](/1._Home)
+- [[1. Home and Introduction | 1._Intro]]
 
 - [2. Design Choices]()
-    - [[my internal link|2.1_Classical_Q]]
-    - [2.1 Classical Q Learning Approach](/2.1_Classical_Q)
-    - [2.2 Temporal-difference n-step](/2.2_N_step_TD_Q)
-    - [2.3 Approximate Q Learning](/2.3_Approximate_Q)
-    - [2.4 Decision Tree Integrated Approximate Q-learning](/2.4_DT_Integrated_Approx_Q)
-    - [2.5 DNN-based Approximate Q Learning](/2.5_DNN_Approx_Q)
-    - [2.6 CNN-based Approximate Q Learning](/2.6_ConvNet_Approx_Q)
-- [3. Approach Evolution and Experiments](/3._Approach_Evolution)
-- [4. Conclusions and Reflections](/4._Challenges_and_Conclusions)
+
+    - [[2.1 Classical Q Learning Approach | 2.1_Classical_Q]]
+    - [[2.2 Temporal-difference n-step | 2.2_N_step_TD_Q]]
+    - [[2.3 Approximate Q Learning | 2.3_Approximate_Q]]
+    - [[2.4 Decision Tree Integrated Approximate Q-learning | 2.4_DT_Integrated_Approx_Q]]
+    - [[2.5 DNN-based Approximate Q Learning | 2.5_DNN_Approx_Q]]
+    - [[2.6 CNN-based Approximate Q Learning | 2.6_ConvNet_Approx_Q]]
+- [[3. Approach Evolution and Experiments | 3._Approach_Evolution]]
+- [[4. Conclusions and Reflections | 4._Challenges_and_Conclusions]]
 
 [Next Page ](/1._Home)
 
