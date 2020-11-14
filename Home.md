@@ -16,8 +16,8 @@
 ## Youtube presentation
 <div  align="center">
 
-[<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.nintendo.com%2Fgames%2Fdetail%2Fyoutube-switch%2F&psig=AOvVaw10I-KDaI5NNXAl1_GkKc4D&ust=1605440027596000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPDs6Kj4ge0CFQAAAAAdAAAAABAD" width="75%" height="75%" />](http://www.youtube.com/watch?v=trbt5UN9wyc "Video presentation")
-
+[<img src="" width="75%" height="75%" />](http://www.youtube.com/watch?v=trbt5UN9wyc "Video presentation")
+![](https://www.nintendo.com/content/dam/noa/en_US/games/switch/y/youtube-switch/youtube-switch-hero.jpg)
 [click here to open in Youtube](https://www.youtube.com/watch?v=trbt5UN9wyc)
 
 </div>
