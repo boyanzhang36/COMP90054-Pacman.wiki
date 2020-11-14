@@ -1,6 +1,7 @@
 - [1. Home and Introduction](/1._Home)
 
 - [2. Design Choices]()
+    - [[my internal link|2.1_Classical_Q]]
     - [2.1 Classical Q Learning Approach](/2.1_Classical_Q)
     - [2.2 Temporal-difference n-step](/2.2_N_step_TD_Q)
     - [2.3 Approximate Q Learning](/2.3_Approximate_Q)
